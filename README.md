@@ -1,35 +1,35 @@
-# Gerenciador de Tarefas
+# Task Manager
 
-Este é um **Gerenciador de Tarefas** simples desenvolvido em PHP. O projeto foi realizado como parte de uma atividade em sala de aula, utilizando o ambiente de desenvolvimento **XAMPP** para configurar o servidor local.
+This is a simple **Task Manager** developed in PHP. The project was completed as part of a classroom activity, using the **XAMPP** development environment to set up the local server.
 
-## Descrição
+## Description
 
-O Gerenciador de Tarefas permite que os usuários criem, editem e excluam tarefas. O sistema oferece uma interface simples e fácil de usar, além de ser totalmente funcional em um servidor local com PHP.
+The Task Manager lets users create, edit, and delete tasks. The system offers a simple, easy-to-use interface and is fully functional on a local PHP server.
 
-## Funcionalidades
+## Features
 
-- **Adicionar tarefa**: O usuário pode criar novas tarefas com título e descrição.
-- **Editar tarefa**: O usuário pode editar informações de uma tarefa existente.
-- **Excluir tarefa**: O usuário pode remover tarefas que não são mais necessárias.
-- **Visualizar tarefas**: O sistema exibe uma lista de tarefas cadastradas.
+- **Add task**: Users can create new tasks with a title and description.
+- **Edit task**: Users can edit the details of an existing task.
+- **Delete task**: Users can remove tasks that are no longer needed.
+- **View tasks**: The system displays a list of saved tasks.
 
-## Tecnologias Utilizadas
+## Technologies Used
 
-- **PHP**: Linguagem de programação utilizada para o backend.
-- **XAMPP**: Ambiente de desenvolvimento local que inclui o Apache (servidor web) e o MySQL (banco de dados).
-- **HTML/CSS**: Estrutura e estilização da interface de usuário.
-- **Banco de Dados MySQL**: Armazenamento das tarefas cadastradas.
+- **PHP**: Programming language used for the backend.
+- **XAMPP**: Local development environment that includes Apache (web server) and MySQL (database).
+- **HTML/CSS**: Structure and styling of the user interface.
+- **MySQL Database**: Storage for saved tasks.
 
-## Como Rodar o Projeto
+## How to Run the Project
 
-### Requisitos
+### Requirements
 
-1. **XAMPP**: Certifique-se de ter o [XAMPP](https://www.apachefriends.org/pt_br/index.html) instalado na sua máquina.
-2. **PHP**: O PHP já vem incluído no XAMPP.
+1. **XAMPP**: Make sure you have [XAMPP](https://www.apachefriends.org/pt_br/index.html) installed on your machine.
+2. **PHP**: PHP is already included with XAMPP.
 
-### Passos
+### Steps
 
-1. Clone este repositório em sua máquina local:
+1. Clone this repository to your local machine:
 
    ```bash
    git clone https://github.com/seu-usuario/gerenciador-de-tarefas.git
